@@ -84,15 +84,13 @@ Make sure your computer has a working webcam.
 - Include more regional and international songs.
 - Integrate music streaming platforms.
 - Maintain mood history and recommendation statistics.
-
- ## Project Screenshots
+## Project Screenshots
 
 ### Emotion Detection
-![Emotion Detection](screenshots/emotion-detection.png)
+![Emotion Detection](screenshots/Screenshot%20(571).png)
 
 ### Song Recommendation
-![Song Recommendation](screenshots/song-recommendation.png)
-
+![Song Recommendation](screenshots/Screenshot%20(573).png)
 ## Author
 **Shreya C.**
 
