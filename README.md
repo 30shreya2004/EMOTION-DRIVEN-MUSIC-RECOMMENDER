@@ -86,11 +86,14 @@ Make sure your computer has a working webcam.
 - Maintain mood history and recommendation statistics.
 ## Project Screenshots
 
-### Emotion Detection
-![Emotion Detection](screenshots/Screenshot%20(571).png)
+## Project Screenshots
 
-### Song Recommendation
-![Song Recommendation](screenshots/Screenshot%20(573).png)
+### Emotion Detection and Song Recommendations
+
+![Project Output 1](screenshots/Screenshot%20(571).png)
+
+![Project Output 2](screenshots/Screenshot%20(573).png)
+
 ## Author
 **Shreya C.**
 
